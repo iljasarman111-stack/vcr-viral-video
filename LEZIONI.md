@@ -13,3 +13,10 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Loudness: in render.py, loudnorm I=-13.4 TP=-1.5 e alimiter 0.86 danno -14.0 LUFS e picco circa -1.5 dBTP.
 - Le ultime battute devono restare a schermo almeno 2 s (la coda della voce va allungata).
 - Il video dei soldati originale durava 34 s ed era troppo lungo: 19-22 s funzionano meglio con le regole.
+
+## 21/12/2026 (video per martedì 22)
+- Migliorato rispetto al ladro: copertina più grande e leggibile (zoom 1.3 sulla scena, pill 120 px), colpo di scena con silenzio vero misurato (-120 dB) prima di "Perfect." e prima di "Him?".
+- Nuovo formato "timeline giorno dopo giorno" (DAY 1 → DAY 34): ogni scena cambia un oggetto (posta, pianta, tacchino, barba) mentre il fan resta uguale; il finale (decorato come albero) è il colpo di scena visivo senza spiegazioni.
+- Nuovo formato "numeri ufficiali": contatori che salgono + barra finale del fan che esce dallo schermo; la fonte (PlayStation Blog) va scritta sotto i numeri, non sopra.
+- Errori trovati: nei primi piani di oggetti (posta, pianta) il fan sparisce e la poltrona vuota sembra dire che se n'è andato: tenere sempre il fan visibile. Un cartellone sopra la testa del fan copre il volto se il fan è grande: misurare prima.
+- Da fare la prossima volta: i personaggi secondari (mamma, bambino) sono semplici; dare a ognuno un dettaglio riconoscibile (grembiule, cappellino).
