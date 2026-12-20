@@ -1,0 +1,15 @@
+# VCR Viral - lezioni per i prossimi video
+
+Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge in fondo le lezioni nuove (più recenti in basso).
+
+## Base (20/12/2026)
+- Il formato "fatto vero + GTA 6" (asteroide, soldati) è quello andato meglio secondo il proprietario: alternarlo con le scenette.
+- Copertina di 3-4 parole in due pill grandi (font 90+ px) a metà schermo, sopra la scena: si legge a 360 px. Le frasi lunghe in box bianco non si leggono.
+- Il titolo passa yt-package solo se non ha parole in comune con la copertina: "6" in "GTA 6" conta, quindi in copertina i numeri vanno scritti in lettere (SIX, FOUR).
+- Le descrizioni non devono raccontare il finale (quella vecchia del ladro lo svelava).
+- La centratura si misura con recBox in T, pill, cap, bubble e nel volto di guy(), più window.check() su tutti i fotogrammi: è stato l'unico modo per arrivare a 0 errori. Gli errori trovati più spesso: pill a y 1150-1200 che con il rimbalzo escono sotto y 1248, pill a y 372 con font 120 che escono sopra y 288, testo inclinato (sk) che sposta il centro di 10 px, personaggi che entrano scivolando dal bordo (meglio farli comparire con pop), folle troppo larghe ai lati.
+- I personaggi che entrano scorrendo dal bordo escono dalla zona sicura: farli comparire con un pop sul posto.
+- Silenzio vero prima del colpo di scena: niente musica e niente effetti nei 0,4-0,8 s prima, misurato sotto -40 dB.
+- Loudness: in render.py, loudnorm I=-13.4 TP=-1.5 e alimiter 0.86 danno -14.0 LUFS e picco circa -1.5 dBTP.
+- Le ultime battute devono restare a schermo almeno 2 s (la coda della voce va allungata).
+- Il video dei soldati originale durava 34 s ed era troppo lungo: 19-22 s funzionano meglio con le regole.
