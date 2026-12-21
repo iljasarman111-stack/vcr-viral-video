@@ -20,3 +20,9 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Nuovo formato "numeri ufficiali": contatori che salgono + barra finale del fan che esce dallo schermo; la fonte (PlayStation Blog) va scritta sotto i numeri, non sopra.
 - Errori trovati: nei primi piani di oggetti (posta, pianta) il fan sparisce e la poltrona vuota sembra dire che se n'è andato: tenere sempre il fan visibile. Un cartellone sopra la testa del fan copre il volto se il fan è grande: misurare prima.
 - Da fare la prossima volta: i personaggi secondari (mamma, bambino) sono semplici; dare a ognuno un dettaglio riconoscibile (grembiule, cappellino).
+
+## 21/12/2026 (video di oggi, fatti a mano dopo che il lavoro automatico si è fermato 4 volte)
+- Regno Unito 14:45: "I Let My Nan Try GTA 6", formato aspettativa vs realtà (un minuto → gioco finito al 100% la mattina dopo). Esperimento, 15 s, loop: la nonna richiede "just one minute?".
+- Stati Uniti 17:45: "I Took GTA 6 to an Interview", formato POV in gioco (il capo urla, poi prende il secondo controller). Esperimento, 15 s, copertina ripresa alla fine ("they kept playing").
+- Nuovi personaggi nan (cardigan rosa, capelli bianchi) e boss (grigio, capelli grigi): funzionano, ma i volti a 360 px restano piccoli; la prossima volta zoom 1.15-1.2 sulla scena.
+- Hashtag nuovi in uso: #GTA6 #VCRviral + tema + #GTAVI #GTA6Funny #GamingShorts #Shorts. Confrontare con i video precedenti (3 hashtag).
