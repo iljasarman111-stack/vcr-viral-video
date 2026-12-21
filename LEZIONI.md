@@ -26,3 +26,8 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Stati Uniti 17:45: "I Took GTA 6 to an Interview", formato POV in gioco (il capo urla, poi prende il secondo controller). Esperimento, 15 s, copertina ripresa alla fine ("they kept playing").
 - Nuovi personaggi nan (cardigan rosa, capelli bianchi) e boss (grigio, capelli grigi): funzionano, ma i volti a 360 px restano piccoli; la prossima volta zoom 1.15-1.2 sulla scena.
 - Hashtag nuovi in uso: #GTA6 #VCRviral + tema + #GTAVI #GTA6Funny #GamingShorts #Shorts. Confrontare con i video precedenti (3 hashtag).
+
+## 21/12/2026 (rifatti dopo la critica del proprietario)
+- Il proprietario: "sono sempre gli stessi". Divano + TV + barra di caricamento + qualcuno che reagisce è diventata una formula fissa: NON usarla più come base. Cambiare ambientazione e struttura, non solo la battuta.
+- Nuovo: "I Obeyed Every Law in GTA 6" (Stati Uniti), dentro Vice City in strada: il fan aspetta il rosso mentre intorno esplode tutto, al verde si prende 5 stelle. Auto grande (scala 1.5) così il volto si vede a 360 px.
+- Nuovo: "How Much Did GTA 6 Make?" (Regno Unito), numeri veri (Take-Two: 3,79 miliardi il primo giorno, 32,5 milioni di copie prima dell'uscita; 43.866 dollari al secondo è un calcolo) sulla spiaggia di Vice City; colpo di scena: le tasche vuote del fan.
