@@ -31,3 +31,8 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Il proprietario: "sono sempre gli stessi". Divano + TV + barra di caricamento + qualcuno che reagisce è diventata una formula fissa: NON usarla più come base. Cambiare ambientazione e struttura, non solo la battuta.
 - Nuovo: "I Obeyed Every Law in GTA 6" (Stati Uniti), dentro Vice City in strada: il fan aspetta il rosso mentre intorno esplode tutto, al verde si prende 5 stelle. Auto grande (scala 1.5) così il volto si vede a 360 px.
 - Nuovo: "How Much Did GTA 6 Make?" (Regno Unito), numeri veri (Take-Two: 3,79 miliardi il primo giorno, 32,5 milioni di copie prima dell'uscita; 43.866 dollari al secondo è un calcolo) sulla spiaggia di Vice City; colpo di scena: le tasche vuote del fan.
+
+## 22/12/2026 (primo giorno del sistema ricerca 9-13 + creazione 13, con voce)
+- Regno Unito: "Who Ruined Christmas in GTA 6?" – neve a Vice City (file di neve trovati dal modder @nima02l, nessun aggiornamento di Natale confermato); la neve sono le piume del cuscino di Babbo Natale dopo un WASTED; inquadratura che sale fino al tetto. Voce narrante + jingle.
+- Stati Uniti: "I Registered a Tank in GTA 6" – glitch virale del carro armato (Kotaku, 19/12); 4 scene diverse (gomme, motorizzazione, drive-thru, parcheggio sopra 3 auto) e finale assurdo: la polizia arriva col suo carro armato e fa la multa.
+- Regole nuove del proprietario applicate: primo secondo già in azione, finale assurdo, voce sempre, niente nomi di marchi di Rockstar (tolto "Burger Shot").
