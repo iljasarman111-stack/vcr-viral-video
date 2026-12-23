@@ -46,3 +46,8 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - 23/12 08:01 (proprietario): NON scrivere più "Unofficial, not affiliated with Rockstar Games" nella descrizione. Lasciare solo "Original animation." se serve.
 - 23/12 08:03 (proprietario): NIENTE scritte piccole di fonte sullo schermo all'inizio del video (tipo "Glitch: viral clip reported by Kotaku..."). La fonte va solo nella descrizione.
 - 23/12 08:04 (proprietario, REGOLA ASSOLUTA): NESSUNA SCRITTA nel video. Niente pill, niente copertina con parole, niente fonti, niente cartelli o insegne con testo, niente numeri a schermo. Solo immagini + voce narrante. Prima della consegna controllare ogni fotogramma: se c'è anche una sola lettera, correggere.
+
+## 23/12/2026 – primi video SENZA SCRITTE (solo immagini + voce)
+- Regno Unito: "I Tried to Beat GTA 6's Christmas House" – luci su macchina, strada, tutta la città; blackout e resta accesa solo la Christmas House (unico luogo natalizio trovato in GTA 6, GTA BOOM). Zoom indietro sulla città per il "di più".
+- Stati Uniti: "Rockstar Patched It. He Didn't Care." – patch vs glitch (nuovo glitch prima persona trovato in meno di 24 ore dopo la patch, Games.gg): recinzione, rampa, trampolino, muro fino al cielo, finale sul camion dell'operaio.
+- Senza scritte la voce deve raccontare la situazione nei primi 2 secondi; l'azione visiva deve essere chiarissima (oggetti grandi, un'idea per scena).
