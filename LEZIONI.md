@@ -36,3 +36,8 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Regno Unito: "Who Ruined Christmas in GTA 6?" – neve a Vice City (file di neve trovati dal modder @nima02l, nessun aggiornamento di Natale confermato); la neve sono le piume del cuscino di Babbo Natale dopo un WASTED; inquadratura che sale fino al tetto. Voce narrante + jingle.
 - Stati Uniti: "I Registered a Tank in GTA 6" – glitch virale del carro armato (Kotaku, 19/12); 4 scene diverse (gomme, motorizzazione, drive-thru, parcheggio sopra 3 auto) e finale assurdo: la polizia arriva col suo carro armato e fa la multa.
 - Regole nuove del proprietario applicate: primo secondo già in azione, finale assurdo, voce sempre, niente nomi di marchi di Rockstar (tolto "Burger Shot").
+
+## 23/12/2026 – PRIMI NUMERI VERI (screenshot del proprietario, 02:10)
+- I Obeyed Every Law in GTA 6 (semaforo): 845 · I Registered a Tank in GTA 6: 565 in 2,5 ore · Who Ruined Christmas in GTA 6?: 225 · How Much Did GTA 6 Make? (solo numeri): 11 · video vecchi divano/barre/POV: 5-21.
+- FORMATO VINCENTE (il proprietario: "continua così"): il fan DENTRO Vice City che prova un trend/glitch/cosa vera del gioco, caos intorno, primo secondo in azione, voce narrante, finale assurdo. Usarlo come base (70%), cambiando sempre situazione, luogo e battuta.
+- Formato debole: video di soli numeri/fatti senza una situazione da ridere. Evitare o usare solo come sfondo di una scenetta.
