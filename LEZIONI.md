@@ -51,3 +51,4 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Regno Unito: "I Tried to Beat GTA 6's Christmas House" – luci su macchina, strada, tutta la città; blackout e resta accesa solo la Christmas House (unico luogo natalizio trovato in GTA 6, GTA BOOM). Zoom indietro sulla città per il "di più".
 - Stati Uniti: "Rockstar Patched It. He Didn't Care." – patch vs glitch (nuovo glitch prima persona trovato in meno di 24 ore dopo la patch, Games.gg): recinzione, rampa, trampolino, muro fino al cielo, finale sul camion dell'operaio.
 - Senza scritte la voce deve raccontare la situazione nei primi 2 secondi; l'azione visiva deve essere chiarissima (oggetti grandi, un'idea per scena).
+- 23/12 19:46: I Tried to Beat GTA 6's Christmas House (primo video SENZA scritte) = 791 visualizzazioni in 4 ore, il più veloce finora. Senza scritte + voce funziona. 48 ore canale: 3.229.
