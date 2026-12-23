@@ -44,3 +44,4 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - 23/12 notte: "Visualizzato vs Scorrimento" 39% (dato ancora parziale, video uscito da 2 ore). Primo frame da rafforzare comunque: faccia del fan grande, movimento già al frame 0 (esplosione, volo, schianto), solo 2-3 parole grosse in copertina, la fonte piccola spostata dopo il secondo 2.
 - 23/12 03:29: il video del carro armato ha portato +3 iscritti in poche ore (6 in totale). Trend virale fresco (glitch di 4 giorni prima) + scene che cambiano + finale assurdo = il modello da seguire.
 - 23/12 08:01 (proprietario): NON scrivere più "Unofficial, not affiliated with Rockstar Games" nella descrizione. Lasciare solo "Original animation." se serve.
+- 23/12 08:03 (proprietario): NIENTE scritte piccole di fonte sullo schermo all'inizio del video (tipo "Glitch: viral clip reported by Kotaku..."). La fonte va solo nella descrizione.
