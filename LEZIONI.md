@@ -98,3 +98,9 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Alternare le strutture narrative (inganno, escalation, corsa contro il tempo, prima/dopo, catena di reazioni). Mai inventare fatti né collegamenti tra storie vere.
 - Ogni giorno: statistiche (Metricool YTEV01/05/06/02 per giorno; dati per video dagli screenshot di Studio del proprietario), quali storie e ganci portano ISCRITTI.
 - Frasi d'invito usate (non ripetere le ultime 3): "Follow for more crazy true stories!" (27/12, test di gravidanza)
+
+## DIRETTIVA STRATEGICA (27/12 20:54): QUALITÀ, VIRALITÀ E CRESCITA
+- SEMPRE 2 video NUOVI al giorno, diversi tra loro; 12-13 s invito compreso; invito vocale solo quando naturale e sempre diverso.
+- Controllo qualità sul video RENDERIZZATO: python3 /home/claude/work/qc.py video.mp4 qc_nome, poi aprire OGNI foglio (5 fotogrammi al secondo, margini disegnati). Voti onesti 1-10 su apertura, storia, fluidità, voce, colpo di scena, iscritti: sotto 8 si migliora prima di consegnare.
+- Mai modificare video già programmati senza autorizzazione. Analisi completa per video ogni lunedì.
+- Primo controllo con qc.py (test di gravidanza, versione con invito): 14,7 s (troppo lungo per l'invito aggiunto); nell'ultima inquadratura i piedi del fan escono dal margine in basso; a 7,8 s un fotogramma di passaggio taglia la testa del fan a sinistra. Errori da non ripetere: zoom finale massimo 1,9 sul fan intero; passaggi di zoom continui, senza stacco a metà.
