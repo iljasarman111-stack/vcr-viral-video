@@ -118,3 +118,10 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Frasi d'invito usate: "He did it! Follow for more!" (27/12, test di gravidanza v7)
 - 27/12 21:43 APPROVATO dal proprietario e programmato: test di gravidanza v7, 28/12 01:30 Europe/Rome (19:30 New York), Metricool id 488788808 uuid 7342340460553784967, pubblicazione automatica. La vecchia v3 resta in bozza ("OLD", id 488778983) e non esce.
 - 27/12 21:57 Confronto deciso col proprietario: resta la v7 alle 01:30. Lezione per i prossimi video: UNIRE i due punti di forza. 1) Un inganno divertente nel gancio, la battuta che la gente ripete (es. "Not for a baby. For GTA 6!" della versione del bagno), MA con la cosa assurda già visibile dal fotogramma 0. 2) Una storia con problema → fatica → vittoria, e un finale che chiude il cerchio dell'inizio (v7). Un tocco comico finale (come il cane) è ben accetto se è legato alla storia.
+
+## 27/12 sera – due nuovi video pronti (in attesa di OK, NON programmati)
+- gta6-speedrun-record.mp4 (12.7 s, -14.6 LUFS): English_Ben, GTA 6 Any% in 21:38:14 (Speedrun.com, 16/12). Proposto 28/12 20:00 (UK).
+- gta6-xbox-ban.mp4 (12.8 s, -14.4 LUFS): obiettivo del Capitolo 2 con nome volgare, il moderatore automatico banna 48 h, Xbox Support ammette l'errore il 14/12. Proposto 29/12 01:30 (USA).
+- Se approvati, coprono gli slot 28/12 20:00 e 29/12 01:30: la creazione delle 13:13 del 28/12 non deve duplicarli.
+- Nuova frase follow usata: "Follow! The robot approves." (speedrun senza follow: non ci stava in modo naturale).
+- Lezioni: apertura con l'elemento assurdo già in scena (lucchetto che pende sopra il trofeo mentre festeggia = ironia drammatica); divano in primo piano per tagliare le gambe nei primi piani; il finale torna alla prima scena con la stessa camera.
