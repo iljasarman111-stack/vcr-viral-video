@@ -97,4 +97,4 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Firma del canale: alla fine il fan guarda in camera + logo sonoro /home/claude/work/sting.py (clic del nastro, riavvolgimento, due note).
 - Alternare le strutture narrative (inganno, escalation, corsa contro il tempo, prima/dopo, catena di reazioni). Mai inventare fatti né collegamenti tra storie vere.
 - Ogni giorno: statistiche (Metricool YTEV01/05/06/02 per giorno; dati per video dagli screenshot di Studio del proprietario), quali storie e ganci portano ISCRITTI.
-- Frasi d'invito usate (non ripetere le ultime 3): —
+- Frasi d'invito usate (non ripetere le ultime 3): "Follow for more crazy true stories!" (27/12, test di gravidanza)
