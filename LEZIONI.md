@@ -90,3 +90,11 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - 27/12 13:30: creato per il 28/12 "He Sold His Leg to Play GTA 6 😳" (gta6-leg-ads.mp4, hoodyirl vende spazio pubblicitario tatuato sulla gamba). Da proporre con il download di una settimana (già pronto).
 - 27/12 19:10: il proprietario vuole video PIÙ VIRALI, non semplici. Nuovo stile (gta6-boss-likes-v2.mp4, 12 s, storia con 23 M di visualizzazioni): gancio al frame 0 con faccia enorme e azione già esplosa, la prima frase è la sfida/posta in gioco, un taglio ogni 1-1,5 s con zoom a scatto, scala che cresce (stanza → tutta la città), silenzio, colpo di scena ultimo secondo.
 - 27/12 19:30: il proprietario vuole scene "come il parto in ospedale, ma meglio": cercare la storia virale PIÙ RECENTE (ultimi 7 giorni) con un'ambientazione assurda. Fatto gta6-pregnancy-test.mp4 (MORPH, GTA 6 su un test di gravidanza, 22/12, ripreso da decine di siti): gancio con depistaggio (sembra un dramma di gravidanza, è GTA 6), 6 location in 13 s, finale a sorpresa col cane che scappa.
+
+## OBIETTIVO PRINCIPALE (27/12 20:40, dal proprietario): ISCRITTI, non solo visualizzazioni
+- VCR Viral = il canale riconoscibile delle storie vere e incredibili su GTA 6. Fan sempre uguale all'avatar, stile grafico sempre lo stesso.
+- Struttura obbligatoria: 0-2 s gancio potentissimo; 2-7 s sviluppo rapido; 7-10 s tensione; 10-12 s rivelazione; ultimo secondo: chiusura soddisfacente + invito vocale a seguire, sempre con frase diversa (mai nel testo del video).
+- Firma del canale: alla fine il fan guarda in camera + logo sonoro /home/claude/work/sting.py (clic del nastro, riavvolgimento, due note).
+- Alternare le strutture narrative (inganno, escalation, corsa contro il tempo, prima/dopo, catena di reazioni). Mai inventare fatti né collegamenti tra storie vere.
+- Ogni giorno: statistiche (Metricool YTEV01/05/06/02 per giorno; dati per video dagli screenshot di Studio del proprietario), quali storie e ganci portano ISCRITTI.
+- Frasi d'invito usate (non ripetere le ultime 3): —
