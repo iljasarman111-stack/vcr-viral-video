@@ -97,7 +97,7 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Firma del canale: alla fine il fan guarda in camera + logo sonoro /home/claude/work/sting.py (clic del nastro, riavvolgimento, due note).
 - Alternare le strutture narrative (inganno, escalation, corsa contro il tempo, prima/dopo, catena di reazioni). Mai inventare fatti né collegamenti tra storie vere.
 - Ogni giorno: statistiche (Metricool YTEV01/05/06/02 per giorno; dati per video dagli screenshot di Studio del proprietario), quali storie e ganci portano ISCRITTI.
-- Frasi d'invito usate (non ripetere le ultime 3): "Follow for more crazy true stories!" (27/12, test di gravidanza)
+- Frasi d'invito usate (non ripetere le ultime 3): "Follow for more!" (27/12, test di gravidanza)
 
 ## DIRETTIVA STRATEGICA (27/12 20:54): QUALITÀ, VIRALITÀ E CRESCITA
 - SEMPRE 2 video NUOVI al giorno, diversi tra loro; 12-13 s invito compreso; invito vocale solo quando naturale e sempre diverso.
@@ -105,3 +105,5 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Mai modificare video già programmati senza autorizzazione. Analisi completa per video ogni lunedì.
 - Primo controllo con qc.py (test di gravidanza, versione con invito): 14,7 s (troppo lungo per l'invito aggiunto); nell'ultima inquadratura i piedi del fan escono dal margine in basso; a 7,8 s un fotogramma di passaggio taglia la testa del fan a sinistra. Errori da non ripetere: zoom finale massimo 1,9 sul fan intero; passaggi di zoom continui, senza stacco a metà.
 - ORARI UFFICIALI (27/12 20:58): primo Short 20:00 Europe/Rome (UK, 19:00 Londra), secondo 01:30 Europe/Rome della notte dopo (USA, 19:30 New York). Sempre nel fuso Europe/Rome; l'ora di Roma si calcola con zoneinfo da Londra/New York (dal 14 al 27/3 e dal 31/10 al 6/11/2027 il secondo esce alle 00:30). I vecchi orari 15:45 e 23:45 non valgono più. Mai programmare senza ok esplicito.
+- 27/12 21:15 test di gravidanza v3: 13,3 s, -14,3 LUFS, picco -2,1; tutti i personaggi nei margini (gioia, divano e finale ricalcolati); stanza larga con stacco netto invece dello zoom indietro che tagliava la testa; invito corto "Follow for more!" + logo sonoro. Controllati tutti i 67 fotogrammi con qc.py. Spostato alle 01:30 del 28/12 (orario USA) su richiesta del proprietario.
+- Regola margini chiarita: nelle inquadrature intere il personaggio sta TUTTO nei margini; nei primi piani (gancio) si può tagliare sotto il petto, ma faccia e azione sempre dentro.
