@@ -125,3 +125,4 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Se approvati, coprono gli slot 28/12 20:00 e 29/12 01:30: la creazione delle 13:13 del 28/12 non deve duplicarli.
 - Nuova frase follow usata: "Follow! The robot approves." e "Follow!" (speedrun).
 - Lezioni: apertura con l'elemento assurdo già in scena (lucchetto che pende sopra il trofeo mentre festeggia = ironia drammatica); divano in primo piano per tagliare le gambe nei primi piani; il finale torna alla prima scena con la stessa camera.
+- Speedrun: tolta la tazza che cade (era una reazione inventata dello sviluppatore). Ora la barba gli cresce fino a terra = metafora delle 80 ore, come per i giocatori sul divano. Regola: niente reazioni inventate di persone reali, solo metafore visive dei fatti.
