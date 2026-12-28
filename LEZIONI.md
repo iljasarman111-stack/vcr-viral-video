@@ -173,3 +173,4 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Nuove frasi follow: "Class dismissed. Follow!", "Take notes, guys. Follow!".
 - Lezioni dal controllo: i fogli volanti non devono mai passare sul viso (lanciarli verso i lati); un oggetto grande tenuto in mano va sopra la testa o di lato, mai davanti al viso; nella scena del gioco i personaggi non devono incrociarsi; le reazioni della moglie restano neutre (sorriso), nessuna reazione inventata.
 - Proposta orari: 29/12 20:00 app missioni, 30/12 01:30 insegnante, 30/12 20:00 fiori (due storie di coppia non di seguito).
+- 28/12 19:45, su richiesta del proprietario ("togli gli ultimi due della programmazione e metti gli ultimi 2 video di oggi"): Xbox ban (29/12 01:30) messo in bozza (non esce), codice nella scatola già in bozza. Programmati: fiori di Lucia 29/12 01:30 (USA), insegnante 29/12 20:00 (UK). Speedrun resta alle 20:00 del 28/12. App delle missioni ancora in attesa.
