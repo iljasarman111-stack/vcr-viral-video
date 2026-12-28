@@ -139,3 +139,5 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Durata media 0:14 = 98% del video: chi resta guarda quasi tutto.
 - Conclusione: il problema NON è il centro o il finale, è il PRIMO SECONDO. La leva più forte è il fotogramma 0 (situazione assurda e riconoscibile subito, come la sala parto + controller).
 - Manca ancora: iscritti per video (scheda Panoramica / modalità avanzata).
+- Studio "prime 4 ore e 43 minuti" (28/12 06:21), visualizzazioni dei 10 Short precedenti: parto 1,1K, polizia 1,1K, patch 943, "He Lost GTA 6 With On…" 929, nonna 82 anni 923, bancomat 897, regalo 892, test di gravidanza 871, pitone 871, casa di Natale 757. Media circa 930.
+- Lezione: TUTTI partono uguali (circa 750-1.100 nelle prime ore = il primo gruppo di prova di YouTube) e poi crescono poco (il migliore arriva a circa 1,4K in totale). Nessun video è ancora uscito dal gruppo di prova. Quello che decide la spinta successiva è la % di chi sceglie di guardare (migliore: 53%) nelle prime ore. Obiettivo: superare il 60% con il primo fotogramma.
