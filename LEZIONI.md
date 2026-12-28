@@ -133,3 +133,9 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Il proprietario lo tiene da parte (video di riserva). Slot 29/12 20:00 e 30/12 01:30 LIBERI: la creazione delle 13:13 del 28/12 fa 2 video come al solito. Non riusare questo video senza il suo OK.
 - Nuova frase follow: "Hide your code, and follow!"
 - Lezioni: sfondo stanza con finestra e poster al posto della TV spenta (nero brutto in alto); scrivania in primo piano per tagliare le gambe; zoom dentro la foto del telefono per mostrare il dettaglio.
+
+## 28/12 – dati Studio del video migliore (parto, "He Played GTA 6 While She...", circa 1.400 visualizzazioni)
+- Ha continuato a guardare 53,1% / ha scorso via 46,9% (media del canale: 38%).
+- Durata media 0:14 = 98% del video: chi resta guarda quasi tutto.
+- Conclusione: il problema NON è il centro o il finale, è il PRIMO SECONDO. La leva più forte è il fotogramma 0 (situazione assurda e riconoscibile subito, come la sala parto + controller).
+- Manca ancora: iscritti per video (scheda Panoramica / modalità avanzata).
