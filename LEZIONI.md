@@ -155,3 +155,9 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - LEZIONE 1: più alta la % di chi sceglie di guardare, più visualizzazioni (53% → 1.450; 35% → 1.034). Il primo fotogramma è la leva n. 1.
 - LEZIONE 2: il video da 21 s ha perso il 20% prima della fine: restare a 12-13 s.
 - LEZIONE 3: circa 1 iscritto ogni 1.200 visualizzazioni. Il problema più grande ora è trasformare chi guarda in iscritto: chiamata al follow nel finale (introdotta dal 28/12), personaggio e suono sempre uguali per far riconoscere la serie. Misurare gli iscritti dei video del 28-29/12 contro questo dato di partenza.
+
+## 28/12 mattina – "qualcosa di magnifico" (in attesa di OK, NON programmato)
+- gta6-mission-app.mp4 (12,8 s, -14,3 LUFS): una creator costruisce un'app che manda il fidanzato ossessionato da GTA 6 in vere "missioni" (caffè, mobili) con segnaposto e cuori; il post fa circa 4 milioni di visualizzazioni; lui non le ha ancora mandato nessuna missione. Fonti: Business Insider (25/12), Kotaku, Dexerto (7/12).
+- Proposto 29/12 20:00 (UK). Se approvato, la creazione delle 13:13 del 28/12 fa un solo video, per il 30/12 01:30.
+- Nuova frase follow: "Your mission: follow!" (legata alla storia).
+- Lezioni applicate: segnaposto rosa enorme sopra la testa già dal fotogramma 0 (con alone bianco per staccarlo dallo sfondo), scene brevi (0,6-2,3 s), finale che torna alla prima scena.
