@@ -161,3 +161,8 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Proposto 29/12 20:00 (UK). Se approvato, la creazione delle 13:13 del 28/12 fa un solo video, per il 30/12 01:30.
 - Nuova frase follow: "Your mission: follow!" (legata alla storia).
 - Lezioni applicate: segnaposto rosa enorme sopra la testa già dal fotogramma 0 (con alone bianco per staccarlo dallo sfondo), scene brevi (0,6-2,3 s), finale che torna alla prima scena.
+
+## 28/12 09:13 – ricerca giornaliera
+- Metricool aggiornato fino al 25/12: 25/12 = 2.812 visualizzazioni e +2 iscritti (giorno migliore finora); iscritti totali 7. Dati per video ancora vuoti.
+- Le storie vere e positive con persone comuni degli ultimi 7 giorni sono poche: si usano anche storie di 4-6 settimane fa se forti e ben verificate (dirlo sempre al proprietario).
+- Scelte del giorno: insegnante che cancella i compiti (aula) e fiori di Lucia (porta di casa). Se l'app delle missioni va il 29/12 20:00, non mettere subito dopo un'altra storia di coppia.
