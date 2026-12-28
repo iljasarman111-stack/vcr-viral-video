@@ -127,3 +127,9 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Lezioni: apertura con l'elemento assurdo già in scena (lucchetto che pende sopra il trofeo mentre festeggia = ironia drammatica); divano in primo piano per tagliare le gambe nei primi piani; il finale torna alla prima scena con la stessa camera.
 - Speedrun: tolta la tazza che cade (era una reazione inventata dello sviluppatore). Ora la barba gli cresce fino a terra = metafora delle 80 ore, come per i giocatori sul divano. Regola: niente reazioni inventate di persone reali, solo metafore visive dei fatti.
 - PROGRAMMATI 27/12 22:25 con OK del proprietario: speedrun id 488846339 (28/12 20:00, Londra 19:00) e ban Xbox id 488846370 (29/12 01:30, New York 28/12 19:30). Gli slot del 28/12 sono COPERTI: la creazione delle 13:13 del 28/12 deve preparare i video per 29/12 20:00 e 30/12 01:30.
+
+## 28/12 mattina – nuovo video su richiesta (in attesa di OK, NON programmato)
+- gta6-code-mistake.mp4 (13,0 s, -14,3 LUFS): un creator inglese posta la foto della scatola di GTA 6 senza disco per lamentarsi, nella foto si vede il codice, qualcuno lo usa prima di lui; alla fine riesce comunque a scaricare il gioco ("Got there in the end"). Fonte: Know Your Meme / Yahoo, 30/11, 3,2 M di visualizzazioni su Instagram.
+- Proposto per 29/12 20:00 (UK). Se approvato, la creazione delle 13:13 del 28/12 deve fare un solo video, per il 30/12 01:30.
+- Nuova frase follow: "Hide your code, and follow!"
+- Lezioni: sfondo stanza con finestra e poster al posto della TV spenta (nero brutto in alto); scrivania in primo piano per tagliare le gambe; zoom dentro la foto del telefono per mostrare il dettaglio.
