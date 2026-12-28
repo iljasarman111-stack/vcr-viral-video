@@ -141,3 +141,17 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Manca ancora: iscritti per video (scheda Panoramica / modalità avanzata).
 - Studio "prime 4 ore e 43 minuti" (28/12 06:21), visualizzazioni dei 10 Short precedenti: parto 1,1K, polizia 1,1K, patch 943, "He Lost GTA 6 With On…" 929, nonna 82 anni 923, bancomat 897, regalo 892, test di gravidanza 871, pitone 871, casa di Natale 757. Media circa 930.
 - Lezione: TUTTI partono uguali (circa 750-1.100 nelle prime ore = il primo gruppo di prova di YouTube) e poi crescono poco (il migliore arriva a circa 1,4K in totale). Nessun video è ancora uscito dal gruppo di prova. Quello che decide la spinta successiva è la % di chi sceglie di guardare (migliore: 53%) nelle prime ore. Obiettivo: superare il 60% con il primo fotogramma.
+
+## 28/12 – ANALISI SETTIMANALE (lunedì) dai dati di YouTube Studio (registrazione schermo)
+| Video | Visual. | Scelto di guardare | % vista (durata media) | Iscritti |
+|---|---|---|---|---|
+| Parto ("He Played GTA 6 While She...") | 1.450 | 53,1% | 98% (0:14) | +1 |
+| Foto persa ("He Lost GTA 6 With One Photo") | 1.280 | 41,0% | 79,8% (0:16 su 0:21) | +1 |
+| Polizia ("Police Turned His Arrest...") | 1.199 | 40,5% | 97,3% (0:14) | +1 |
+| Legge ("I Obeyed Every Law in GTA 6") | 1.143 | 44,7% | 90,1% (0:15) | +1 |
+| Bancomat ("I Towed an ATM Home...") | 1.034 | 35,0% | 118% (0:18, rivisto) | 0 |
+- Canale 28 giorni: 11.435 visualizzazioni. Traffico 93-96% dal feed Shorts. Spettatori nuovi 96-99,5%, abituali < 0,1%: nessuno torna.
+- Paesi: USA 16,7% e UK 15,4% (polizia); UK 10,9% e Australia 6,7% (parto). Età (parto): 13-17 anni 55%. Dispositivi: telefono 42-51%, TV 20-30%, tablet 16-21%.
+- LEZIONE 1: più alta la % di chi sceglie di guardare, più visualizzazioni (53% → 1.450; 35% → 1.034). Il primo fotogramma è la leva n. 1.
+- LEZIONE 2: il video da 21 s ha perso il 20% prima della fine: restare a 12-13 s.
+- LEZIONE 3: circa 1 iscritto ogni 1.200 visualizzazioni. Il problema più grande ora è trasformare chi guarda in iscritto: chiamata al follow nel finale (introdotta dal 28/12), personaggio e suono sempre uguali per far riconoscere la serie. Misurare gli iscritti dei video del 28-29/12 contro questo dato di partenza.
