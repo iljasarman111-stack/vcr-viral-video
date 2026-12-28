@@ -166,3 +166,10 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - Metricool aggiornato fino al 25/12: 25/12 = 2.812 visualizzazioni e +2 iscritti (giorno migliore finora); iscritti totali 7. Dati per video ancora vuoti.
 - Le storie vere e positive con persone comuni degli ultimi 7 giorni sono poche: si usano anche storie di 4-6 settimane fa se forti e ben verificate (dirlo sempre al proprietario).
 - Scelte del giorno: insegnante che cancella i compiti (aula) e fiori di Lucia (porta di casa). Se l'app delle missioni va il 29/12 20:00, non mettere subito dopo un'altra storia di coppia.
+
+## 28/12 13:13 – creazione (2 video, in attesa di OK, NON programmati)
+- gta6-teacher-homework.mp4 (13,0 s, -14,4 LUFS): insegnante spagnolo che cancella i compiti e sposta l'esame per l'uscita di GTA 6 ("avevo la vostra età quando uscì GTA 5"); colpo di scena: compiti extra la settimana prima. Fonti: IBTimes, Dexerto (16/11), Cadena SER. Titolo "Teacher Cancelled Homework for GTA 6 😳". Voti 8/9/8/8/8/8.
+- gta6-lucia-flowers.mp4 (13,0 s, -14,0 LUFS): marito esce per il cibo del gatto e torna con fiori e gelato perché nel gioco li compra a Lucia; internet: "GTA 6 sta addestrando gli uomini" (metafora: palestra con mazzi di fiori al posto dei pesi). Fonte: IBTimes (27/11), post originale di Monroe Cammack su Threads. Titolo "GTA 6 Made Him Buy Her Flowers 💐". Voti 8/8/8/8/8/8.
+- Nuove frasi follow: "Class dismissed. Follow!", "Take notes, guys. Follow!".
+- Lezioni dal controllo: i fogli volanti non devono mai passare sul viso (lanciarli verso i lati); un oggetto grande tenuto in mano va sopra la testa o di lato, mai davanti al viso; nella scena del gioco i personaggi non devono incrociarsi; le reazioni della moglie restano neutre (sorriso), nessuna reazione inventata.
+- Proposta orari: 29/12 20:00 app missioni, 30/12 01:30 insegnante, 30/12 20:00 fiori (due storie di coppia non di seguito).
