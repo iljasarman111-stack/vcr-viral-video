@@ -185,3 +185,12 @@ Il lavoro automatico legge questo file prima di ogni video e alla fine aggiunge 
 - 29/12 02:15 – gta6-girlfriend-contract-v4.mp4 (13,0 s, -14,3 LUFS): finale rifatto su richiesta ("colpo di scena virale"). "He wins either way" in due colpi (controller che spunta con bagliore = 10 giorni di gioco; custodia del gioco con la banconota = lei glielo paga), sopracciglia che ballano; "Sign here" con la piuma che picchietta la firma di lei sul foglio; su "Follow!" lui porge la piuma a chi guarda con scintille e logo sonoro. Transizioni più morbide (spostamento 60 px) per non far uscire i personaggi dai margini nei passaggi. Lezione: nei passaggi veloci controllare i primi fotogrammi di ogni scena.
 - 29/12 01:28: su ordine del proprietario ('pubblicalo adesso') programmata la v4 per le 01:33 (Metricool id 491144213), titolo 'She Signed His GTA 6 Contract 😳'. La v1 del contratto resta in bozza.
 - 29/12 03:39: il proprietario ha caricato a mano la v4 del contratto dall'app YouTube (Metricool bloccato dal limite giornaliero di caricamenti YouTube, 'Video Uploads per day', si azzera verso le 09:00). Primo dato: 5 mi piace in poco più di un'ora (l'insegnante ne aveva 3 dopo 2 ore). Chiedere visualizzazioni e % che sceglie di guardare.
+
+## REGOLE DI QUALITÀ DEL PROPRIETARIO (29/12 03:42) – valgono per TUTTI i prossimi video
+Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspetto pur mantenendo identità e avatar.
+1. Ogni oggetto di cui parla la voce (orologio, TV, telefono, contratto, soldi...) deve essere INTERO, grande e centrato nella sua inquadratura: mai tagliato dal bordo. Errore da non ripetere: nel contratto l'orologio dei "dieci giorni" era tagliato a metà sul bordo sinistro e confondeva.
+2. Un solo centro d'attenzione per inquadratura: la camera inquadra esattamente ciò che la voce sta dicendo; i dettagli piccoli con uno zoom pulito e centrato.
+3. Niente oggetti decorativi che possono essere scambiati per altro o che si ripetono in più scene (es. i cartoni della pizza sembravano pile di documenti).
+4. Facce sempre visibili; controllare anche i primi fotogrammi di ogni scena e i passaggi.
+5. Gli ultimi 2 secondi sono il momento più forte e chiaro, con l'invito a seguire legato alla storia; dare un motivo per mettere like e commentare (domanda nella descrizione, finale che fa dire "vince lui!").
+6. Nel controllo qualità chiedersi per ogni scena: "Una persona che non conosce la storia capisce cosa sta vedendo in mezzo secondo?" Se no, rifare la scena.
