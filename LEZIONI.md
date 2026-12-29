@@ -245,3 +245,11 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - 29/12 19:07 (screenshot Studio, ultimi 28 giorni, tutto il canale): +9 iscritti; 41,1% ha continuato a guardare (prima 39,5%), 58,9% ha continuato a scorrere. Migliori amici: 610 visualizzazioni e 8 like dopo 2 ore.
 - 29/12 21:14 VOCE PIÙ UMANA E CHIARA (richiesta del proprietario): voice3.py. Per ogni frase 9 versioni, tengo quella con l'intonazione più viva (stessa altezza media e stessa durata delle altre); voce un po' più calda (DEEP .96 con i tempi compensati); esclamazioni +3%; piccoli respiri dove c'è spazio; catena di chiarezza senza eco (taglio a 330 Hz, presenza forte a 2,6 e 4,8 kHz, consonanti nitide); musica più bassa sotto la voce (ducking 0,86, livello 0,48). Usata per hotel v2 e nonna v2 (30/12). Da ora usare voice3.build() per tutti i video.
 - 29/12 21:19 REGOLA DEL PROPRIETARIO: la voce chiara v2 gli piace. Tutti i video della creazione devono essere 10/10 con l'audio migliore: usare SEMPRE voice3.build() (9 versioni per frase, catena di chiarezza, respiri) e il mix con ducking 0,86 e musica 0,48 (sound_gm3.py / sound_ht3.py).
+- 29/12 21:20 REGOLA DEL PROPRIETARIO (la più importante): puntare al 10/10 VERO in generale, non solo al rispetto della lista di regole. Il voto vero lo danno gli spettatori (oggi canale 41,1% "ha continuato a guardare", record 60,9%, obiettivo 80-90%). Il mio voto onesto attuale: 7,5. Per salire, in ogni video:
+  1) primo secondo: azione assurda già in corso, faccia grande e un movimento forte nei primi 0,3 s (niente fotogramma fermo);
+  2) personaggi più vivi: braccia, testa, sopracciglia e corpo che reagiscono in ogni scena, piccoli rimbalzi, mai statici;
+  3) una gag visiva in più per video (come il telefono lanciato via o la falena nel portafoglio);
+  4) voce chiara v2 con intonazione viva, ogni parola importante sincronizzata con un'immagine;
+  5) colpo di scena che si capisce anche senza audio;
+  6) dopo ogni video, confrontare "ha continuato a guardare" e iscritti e scrivere cosa cambiare.
+  Il voto che do a ogni video deve stimare come lo giudicherà il pubblico, non solo se rispetta le regole.
