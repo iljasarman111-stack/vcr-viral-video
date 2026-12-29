@@ -1,0 +1,2 @@
+from voice3 import *
+build([(0.05,'ðɪs ɡɹˈænmɑː, ˈeɪɾi tˈuː, ɪz hˈʊkt ɔn dʒˌiːtˌiːˈeɪ sˈɪks.',.66,0),(2.68,'ɔnðə ɹˈeɪdɪoʊ, ʃiː ˈæskt fɚɹə plˈeɪsteɪʃən.',.74,0),(4.75,'ɔn kɹˈɪsməs... ɐ ɡˈoʊldən ɡˈɪft!',.78,1),(7.35,'ɪt wˈʌzənt ɐ plˈeɪsteɪʃən...',.8,0),(8.85,'ɪt wʌz ɐn ˈɛksbɑːks!',.76,1),(9.95,'æt hɜː ɹˈeɪdʒ... sˈæntə stˈɪl ɛɡzˈɪsts!',.66,1),(12.02,'hˈɪt fˈɑːloʊ fɔːɹ mˈoːɹ!',.66,1)],'voice_gm3.wav')
