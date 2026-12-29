@@ -259,3 +259,4 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
   - talk.js: incollare SEGS e usare mouthAt(t,ruolo,boccaChiusa) per la bocca e talking(t,ruolo) per gesti e testa mentre parla.
   - Il narratore racconta; i personaggi dicono le loro battute brevi (2-4 parole) solo se la fonte le riporta o sono reazioni ovvie senza inventare fatti.
   - Personaggi mai fermi: respiro del corpo, testa e sopracciglia che reagiscono, mani che gesticolano quando parlano, rimbalzi su gioia e sorpresa.
+- 30/12 00:25 REGOLA DEL PROPRIETARIO: non aspettare che sia lui a chiedere miglioramenti: ogni video va consegnato già 10/10 con TUTTO fatto benissimo (storia bella, ridicola, che attira tutti; titolo, descrizione, hashtag e tag forti e virali). Il test: se lui guarda il video, mette like e si iscrive subito. Se non è così, il video non è finito.
