@@ -205,3 +205,14 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - 29/12 05:10 (proprietario): versione 2 del capo programmata OGGI 29/12 alle 20:00 (post aggiornato, uuid -505193106012223144, nuovo id 491392330), al posto della versione 1 del 30/12. Unico post programmato attivo; resta solo la bozza del codice nella scatola (bozza, non esce).
 - 29/12 05:11 (proprietario): video del capo v2 spostato alle 18:45 di oggi (17:45 a Londra, 12:45 a New York), nuovo id 491394489. Controllo uscita alle 19:05.
 - 29/12 05:15 (proprietario): video del capo v2 spostato alle 23:00 di oggi (22:00 Londra, 17:00 New York), nuovo id 491398642. Motivo: un solo orario per UK+USA, sera UK e fine scuola/lavoro costa est (studio Buffer: Shorts al massimo tra le 18 e le 23 ora locale). Controllo uscita alle 23:20.
+
+## STANDARD 10/10 DEL PROPRIETARIO (29/12 05:21) – vale per OGNI video da ora in poi
+"Devi fare sempre i video 10/10 come hai fatto prima": il modello è gta6-boss-same-days-v2.mp4. Cosa lo rende 10/10 e va ripetuto sempre:
+1. Hook che spiega SUBITO la situazione con immagini (oggetto chiave grande + nuvoletta/indizio del gioco + tensione: timbro sospeso, sudore).
+2. 9-10 inquadrature diverse, nessuna ripetuta, ognuna aggiunge un'informazione; alternare due persone, primi piani singoli (z 1,6-1,8, senza l'altro personaggio tagliato) e dettagli dall'alto degli oggetti, interi e centrati.
+3. Ogni frase della voce ha la sua immagine esatta; battute brevi, MAI sovrapposte (controllare i segmenti della voce dopo averla generata, con almeno 0,08 s tra una frase e l'altra).
+4. Silenzio di circa 1 s prima del colpo di scena, su un primo piano del fan che capisce piano piano.
+5. Colpo di scena visivo inequivocabile (l'oggetto identico, mostrato accanto alla faccia del personaggio), poi dettaglio dei due oggetti affiancati.
+6. Finale = reazione legata alla storia (incredulità, doppia presa, ghigno 'grin', bocca 'gasp'), niente coriandoli o festeggiamenti a caso; follow con tutti e due che guardano in camera.
+7. Fedeltà alla fonte: se la fonte non dice una cosa (es. "il capo giocherà"), non mostrarla; farla solo intuire con la battuta.
+8. Controllo: tutti i fogli qc, i primi fotogrammi di ogni scena, OCR, voce senza sovrapposizioni, LUFS e picco; voti onesti.
