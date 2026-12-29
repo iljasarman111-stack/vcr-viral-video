@@ -253,3 +253,4 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
   5) colpo di scena che si capisce anche senza audio;
   6) dopo ogni video, confrontare "ha continuato a guardare" e iscritti e scrivere cosa cambiare.
   Il voto che do a ogni video deve stimare come lo giudicherà il pubblico, non solo se rispetta le regole.
+- 29/12 23:06 METRICOOL PIANO FREE: massimo 20 post pubblicati al mese (si azzera il 1° del mese). A dicembre raggiunto: la moglie delle 21:45 è fallita ("You have reached your Metricool account limit"), caricata a mano dal proprietario alle 23:10. Fino al 31/12 i video si consegnano per il caricamento a mano (file + titolo + descrizione + hashtag + tag pronti da copiare). Dal 1° gennaio contare i post: massimo 20 al mese = 2 al giorno solo per 10 giorni, avvisare il proprietario prima di finirli.
