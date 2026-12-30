@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#000}</style>
+<canvas id=c width=2560 height=1440></canvas><script src="lib.js"></script><script>
+function palmS(X,Y0,s){x.save();x.translate(X,Y0);x.scale(s,s);x.strokeStyle='#2a1040';x.lineWidth=16;x.beginPath();x.moveTo(0,0);x.quadraticCurveTo(10,-110,30,-210);x.stroke();x.fillStyle='#2a1040';for(let i=0;i<6;i++){x.save();x.translate(30,-210);x.rotate(-2.6+i*.95);x.beginPath();x.ellipse(55,0,62,14,0,0,7);x.fill();x.restore()}x.restore()}
+function sky(){const g=x.createLinearGradient(0,0,0,1440);g.addColorStop(0,'#24104f');g.addColorStop(.38,'#6a34b8');g.addColorStop(.66,'#ff5fa0');g.addColorStop(.9,'#ffb04d');x.fillStyle=g;x.fillRect(0,0,2560,1440);
+ const r=rng(11);x.fillStyle='rgba(255,255,255,.8)';for(let i=0;i<70;i++){const X=r()*2560,Yy=r()*420;x.beginPath();x.arc(X,Yy,1.5+r()*2.5,0,7);x.fill()}
+ // retro striped sun
+ x.save();x.beginPath();x.arc(1280,1010,360,0,7);x.clip();const sg=x.createLinearGradient(0,650,0,1370);sg.addColorStop(0,'#fff27a');sg.addColorStop(1,'#ff8a4d');x.fillStyle=sg;x.fillRect(900,640,760,740);
+ x.fillStyle='#ff6fa0';for(let k=0;k<7;k++){const yy=900+k*48;x.fillRect(900,yy,760,8+k*4)}x.restore();
+ // skyline
+ const q=rng(3);let X=-40;while(X<2600){const w=90+q()*150,hh=120+q()*330;x.fillStyle='#2a1450';x.fillRect(X,1108-hh,w,hh);x.fillStyle='rgba(255,216,138,.85)';for(let yy=1108-hh+24;yy<1088;yy+=46)for(let xx=X+18;xx<X+w-24;xx+=36)if(q()>.35)x.fillRect(xx,yy,16,22);X+=w+10+q()*30}
+ x.fillStyle='#1c1238';x.fillRect(0,1108,2560,332);x.fillStyle='#ffd34a';for(let i=0;i<14;i++)x.fillRect(i*200+30,1280,110,14);
+ palmS(170,1140,2.2);palmS(420,1140,1.6);palmS(2390,1140,2.2);palmS(2150,1140,1.6)}
+function title(){const cx=1440;x.save();x.translate(cx,668);x.rotate(-.035);
+ let fs=190;x.font=fs+'px "Archivo Black"';while(x.measureText('VCR VIRAL').width>1180)fs-=4,x.font=fs+'px "Archivo Black"';
+ x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';
+ x.fillStyle='rgba(18,7,40,.55)';x.fillText('VCR VIRAL',12,16);
+ x.lineWidth=30;x.strokeStyle=N;x.strokeText('VCR VIRAL',0,0);
+ const g=x.createLinearGradient(0,-fs/2,0,fs/2);g.addColorStop(0,'#fff27a');g.addColorStop(.55,'#ffd34a');g.addColorStop(1,'#ff9a3d');x.fillStyle=g;x.fillText('VCR VIRAL',0,0);
+ x.lineWidth=5;x.strokeStyle='rgba(255,255,255,.6)';x.strokeText('VCR VIRAL',-3,-4);x.restore();
+ // subtitle pill
+ const sub='TRUE GTA 6 STORIES  \u2022  NEW EVERY DAY';let s2=82;x.font=s2+'px Anton';while(x.measureText(sub).width>1060)s2-=2,x.font=s2+'px Anton';
+ const w=x.measureText(sub).width+90;x.save();x.translate(cx,818);x.rotate(-.035);rr(-w/2,-62,w,124,62,'#120728',N,10);rr(-w/2+10,-52,w-20,104,52,'#ff3a8c');
+ x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(sub,0,6);x.restore()}
+function art(){sky();
+ // the host: same face as the channel avatar, waving
+ const t=.4;guy('fan',690,1180-213*.78-70,.78,t,{stand:1,mouth:'grin',lx:.5,brow:-1,L:[-110,-60],R:[150,-330]});
+ title();window.done=1}
+document.fonts.load('100px "Archivo Black"').then(()=>document.fonts.load('80px Anton')).then(art);
+</script>
