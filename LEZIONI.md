@@ -300,3 +300,8 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Dopo ~2,5 ore: 39,6% ha continuato a guardare (papà 51,1%, nonna 31,8%), ~90-100 visualizzazioni.
 - Perché secondo me: 1) primo fotogramma = uomo a letto che starnutisce, niente di assurdo e niente GTA a vista; 2) la storia è "lavoro + malattia + dottore": per capirla serve l'audio; 3) il colpo di scena (dottore pieno di chiamate) è un CONCETTO, non un'immagine che fa ridere da sola — stessa lezione di nonna/moglie doppiatrice; 4) titolo sul lavoro, non sul gioco; 5) uscito alle 18 invece delle 17.
 - Regola: il primo fotogramma deve mostrare GTA 6 (TV/pad/gioco) + una faccia grande con un'emozione esagerata. Il colpo di scena deve essere un'immagine che si capisce muta in 1 secondo.
+
+## 30/12 sera: il video del papà è il MIGLIORE del canale
+- "His Dad Waited 5 YEARS... GTA 6 😳" dopo 18 h: 1,7K visualizzazioni, percentuale media visualizzata 131,6% (la gente lo riguarda: il loop funziona), 21 like, 1° su 10. Ha continuato a guardare 51,1%.
+- Da copiare: storia di famiglia con emozione + numero forte nel titolo (5 YEARS) + colpo di scena che si VEDE (il papà dentro il gioco) + finale che riporta all'inizio + uscita verso le 03:00 di Roma (prima serata USA).
+- Da evitare (video malato, 39,6%): inizio senza GTA a vista, storia che si capisce solo con l'audio, colpo di scena che è un'idea.
