@@ -312,3 +312,6 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Nuovo inizio "video reazione": gioco GTA 6 in alto + faccia enorme che piange sotto, già dal fotogramma 0. Nel colpo di scena una bollina con la sua faccia, così c'è sempre una faccia.
 - Errori corretti: lacrime assenti al fotogramma 0; papà dietro al divano coperto dalla mamma (alzato e spostato); bancone disegnato dietro le gambe (va davanti); papà nella vetrina fuori dal riquadro; bollina troppo zoomata (capelli tagliati).
 - Copertina consigliata: 1,0 s (faccia che piange + GTA 6 sopra).
+
+## REGOLA NUOVA HASHTAG (proprietario, 30/12 21:55)
+- Ora vuole ANCHE gli hashtag generici più virali che c'entrano (#shorts, #viral, #gaming, #wholesome ecc.) insieme a quelli della storia. Massimo 15 in totale (oltre i 15 YouTube li ignora tutti). I primi 3 sono quelli che si vedono sopra il titolo: #gta6 + #shorts + il più forte della storia. Sempre #vcrviral.
