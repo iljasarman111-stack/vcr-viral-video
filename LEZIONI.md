@@ -305,3 +305,10 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - "His Dad Waited 5 YEARS... GTA 6 😳" dopo 18 h: 1,7K visualizzazioni, percentuale media visualizzata 131,6% (la gente lo riguarda: il loop funziona), 21 like, 1° su 10. Ha continuato a guardare 51,1%.
 - Da copiare: storia di famiglia con emozione + numero forte nel titolo (5 YEARS) + colpo di scena che si VEDE (il papà dentro il gioco) + finale che riporta all'inizio + uscita verso le 03:00 di Roma (prima serata USA).
 - Da evitare (video malato, 39,6%): inizio senza GTA a vista, storia che si capisce solo con l'audio, colpo di scena che è un'idea.
+
+## 30/12 notte: video "Her Parents' Dream Made It Into GTA 6 😭" (per le 03:00 del 31/12)
+- Fonte: Dexerto 22/11/2026 (+ Attack of the Fanboy, Parenting Patch): la figlia di genitori immigrati vede quello che sembra il ristorante di famiglia dentro GTA 6; "I'm crying so bad"; votato miglior posto per la colazione della città; legge i messaggi alla famiglia; la nonna: "Gracias y que Dios los bendiga siempre". Rockstar NON ha confermato → nella descrizione "what looks like".
+- Modello papà: famiglia + emozione + colpo di scena che si VEDE (stesso ristorante, vero e nel gioco, uno sopra l'altro).
+- Nuovo inizio "video reazione": gioco GTA 6 in alto + faccia enorme che piange sotto, già dal fotogramma 0. Nel colpo di scena una bollina con la sua faccia, così c'è sempre una faccia.
+- Errori corretti: lacrime assenti al fotogramma 0; papà dietro al divano coperto dalla mamma (alzato e spostato); bancone disegnato dietro le gambe (va davanti); papà nella vetrina fuori dal riquadro; bollina troppo zoomata (capelli tagliati).
+- Copertina consigliata: 1,0 s (faccia che piange + GTA 6 sopra).
