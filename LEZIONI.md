@@ -295,3 +295,8 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Nuova inquadratura: la TV è "la telecamera" → i personaggi guardano verso di noi, facce grandi e di fronte; il gioco si vede a schermo intero dopo una spinta in avanti nel silenzio.
 - Errori trovati e corretti: finestra con skywin p=.26 = notte (per l'alba serve p≈.18); divano rosso + maglia rosa = poco contrasto (divano blu); il marito dietro la moglie aveva la faccia coperta (spostato e alzato); in primo piano compariva un pezzo della moglie al bordo (non disegnata nel primo piano); mano davanti all'occhio dell'avatar (alzata sopra la fronte); fondo nero sotto la scena del gioco (pavimento allungato).
 - Copertina consigliata: 9,4 s (lei che esulta, lui sconvolto) — il lamantino non va in copertina per non rovinare il colpo di scena.
+
+## 30/12 risultato video "He Called In Sick on GTA 6 Day" (uscito ~18:10)
+- Dopo ~2,5 ore: 39,6% ha continuato a guardare (papà 51,1%, nonna 31,8%), ~90-100 visualizzazioni.
+- Perché secondo me: 1) primo fotogramma = uomo a letto che starnutisce, niente di assurdo e niente GTA a vista; 2) la storia è "lavoro + malattia + dottore": per capirla serve l'audio; 3) il colpo di scena (dottore pieno di chiamate) è un CONCETTO, non un'immagine che fa ridere da sola — stessa lezione di nonna/moglie doppiatrice; 4) titolo sul lavoro, non sul gioco; 5) uscito alle 18 invece delle 17.
+- Regola: il primo fotogramma deve mostrare GTA 6 (TV/pad/gioco) + una faccia grande con un'emozione esagerata. Il colpo di scena deve essere un'immagine che si capisce muta in 1 secondo.
