@@ -315,3 +315,9 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 
 ## REGOLA NUOVA HASHTAG (proprietario, 30/12 21:55)
 - Ora vuole ANCHE gli hashtag generici più virali che c'entrano (#shorts, #viral, #gaming, #wholesome ecc.) insieme a quelli della storia. Massimo 15 in totale (oltre i 15 YouTube li ignora tutti). I primi 3 sono quelli che si vedono sopra il titolo: #gta6 + #shorts + il più forte della storia. Sempre #vcrviral.
+
+## 30/12 sera: il proprietario boccia il video del ristorante ("non si capisce niente")
+- Cause: troppi riquadri (gioco + faccia in un box + bollina + schermo diviso), 12 tagli in 13 s, personaggi piccoli, storia che va spiegata (immigrati, colazione, gioco).
+- REGOLA NUOVA (scelte del proprietario): "cartone vero, scene continue": 2-3 ambienti al massimo, personaggi GRANDI che si vedono sempre bene, ogni cosa raccontata dalle azioni e dai movimenti; niente riquadri o schermi divisi; durata 15-20 s se serve per capire; prendersi tutto il tempo necessario.
+- Nuovo video (al posto del ristorante, 02:53 del 31/12): "Who's Playing GTA 6 at 3 AM? 😳" — figlio che alle 3 di notte sbircia, entra, sotto una TV quasi sul soffitto c'è qualcuno di spalle col pad; si gira: è la MAMMA con i bigodini e il succo di frutta per bambini. Fonte: Shazoo 22/12/2026 da Reddit r/GTA ("My mom won't stop playing GTA 6, 3am btw"). 14,1 s, 6 scene continue. Copertina 7,2 s.
+- Tecnica: personaggio di spalle (momB) + giravolta (scala x 1→0→1) per la rivelazione; divano basso (schienale a 1060) se no la persona seduta sparisce.
