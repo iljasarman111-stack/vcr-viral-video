@@ -12,12 +12,12 @@ function art(){cv.width=2560;cv.height=1440;
  x.globalAlpha=.16;burst(1280,720,1700,40,'#ffffff','rgba(0,0,0,0)');x.globalAlpha=1;
  x.globalAlpha=.18;dots(0,0,2560,1440,34,5,'#001a8c');x.globalAlpha=1;
  // yellow comic panel behind the text
- const PX=1450,PY=702;x.save();x.translate(PX,PY);x.rotate(-.03);rr(-450,-150,900,300,36,YL,N,11);x.globalAlpha=.25;dots(-430,-130,860,260,24,3.5,'#ff9a00');x.globalAlpha=1;x.restore();
- const f=txt('TRUE GTA 6',PX,648,124,800,-.03,WT,RD,'"Archivo Black"');txt('STORIES',PX,760,f,800,-.03,WT,RD,'"Archivo Black"');
- x.save();x.translate(1780,862);x.rotate(.05);x.font='52px Anton';const sb='NEW EVERY DAY';const w=x.measureText(sb).width+70;rr(-w/2,-38,w,76,38,RD,N,8);x.fillStyle=WT;x.textAlign='center';x.textBaseline='middle';x.fillText(sb,0,4);x.restore();
+ const PX=1450,PY=694;x.save();x.translate(PX,PY);x.rotate(-.03);rr(-450,-140,900,280,36,YL,N,11);x.globalAlpha=.25;dots(-430,-120,860,240,24,3.5,'#ff9a00');x.globalAlpha=1;x.restore();
+ const f=txt('TRUE GTA 6',PX,642,122,760,-.03,WT,RD,'"Archivo Black"');txt('STORIES',PX,748,f,760,-.03,WT,RD,'"Archivo Black"');
+ x.save();x.translate(1768,836);x.rotate(.045);x.font='50px Anton';const sb='NEW EVERY DAY';const w=x.measureText(sb).width+70;rr(-w/2,-38,w,76,38,RD,N,8);x.fillStyle=WT;x.textAlign='center';x.textBaseline='middle';x.fillText(sb,0,4);x.restore();
  // the host, pointing at the promise (full body on TVs)
  const k=1.12;guy('fan',780,690+282*k,k,.4,{stand:1,mouth:'grin',wide:1,brow:-1,lx:.9,ly:-.1,L:[-100,10],R:[200,-215],finger:0});
- spark(640,590,30,YL);spark(1010,560,22,WT);spark(1930,585,28,WT);spark(1110,880,20,YL);
+ spark(640,590,30,YL);spark(1010,560,22,WT);spark(1930,585,28,WT);spark(1080,868,20,YL);
  window.done=1}
 document.fonts.load('100px "Archivo Black"').then(()=>document.fonts.load('80px Anton')).then(art);
 </script>
