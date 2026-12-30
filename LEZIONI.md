@@ -289,3 +289,9 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Starnuto: le particelle partivano dal viso e lo coprivano → partono sopra e ai lati della testa.
 - Borsa del ghiaccio che scivola nella reazione: deve uscire dal viso entro 0.2 s.
 - Voci: ruoli n/b/y/d con voice3r; nessuna sovrapposizione. Copertina consigliata: 9,2 s.
+
+## 30/12 video A: "My Wife Took Over My GTA 6... 😳" (per le 21:45)
+- Fonte: We Got This Covered 26/11/2026 (TikTok di un comico canadese). Le frasi del marito sono della fonte; la moglie non parla. Il semaforo rosso NON è nella fonte: ho usato le strisce pedonali (che c'è).
+- Nuova inquadratura: la TV è "la telecamera" → i personaggi guardano verso di noi, facce grandi e di fronte; il gioco si vede a schermo intero dopo una spinta in avanti nel silenzio.
+- Errori trovati e corretti: finestra con skywin p=.26 = notte (per l'alba serve p≈.18); divano rosso + maglia rosa = poco contrasto (divano blu); il marito dietro la moglie aveva la faccia coperta (spostato e alzato); in primo piano compariva un pezzo della moglie al bordo (non disegnata nel primo piano); mano davanti all'occhio dell'avatar (alzata sopra la fronte); fondo nero sotto la scena del gioco (pavimento allungato).
+- Copertina consigliata: 9,4 s (lei che esulta, lui sconvolto) — il lamantino non va in copertina per non rovinare il colpo di scena.
