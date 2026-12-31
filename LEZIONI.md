@@ -352,3 +352,10 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Da oggi: storie con posta in gioco chiara (lavoro, soldi, regalo enorme) + azione fisica che si vede; 15-20 s; luci e ombre (lit layer del video mucca) come stile base.
 - Limite: voce sintetica unica finché huggingface.co è bloccato (detto al proprietario).
 - Scelte di oggi: A 21:45 "He Quit His Job for GTA 6 😳" (Reddit r/roommates, WGTC 25/12); B 17:00 "She Wants to WATCH Him Play GTA 6 😳" (Reddit AITA, TwistedSifter 24/11). La nonna col regalo di Natale era già fatta: scartata.
+
+## 31/12 13:13 - Video B "She Wants to WATCH Him Play GTA 6 😳" (per le 17:00)
+- Fonte: Reddit AITA via TwistedSifter 24/11/2026 (lui 39, lei 34, 6 mesi; vuole una PS5 da 600 $ solo per guardarlo giocare; "all her friends are watching their boyfriends play"; "why I can't be a normal boyfriend").
+- Struttura: pressione (scatola in faccia) -> "non vuole giocare" -> popcorn davanti alla TV spenta -> 1 s di silenzio -> "Why?" -> panoramica sul palazzo di fronte: in ogni finestra un'amica coi popcorn guarda il fidanzato giocare -> "Why can't you be a normal boyfriend?" -> lui stringe il portafoglio -> ritorno all'inizio.
+- Stile: luci del video mucca (lit layer) in salotto serale; 10 inquadrature in 13,8 s.
+- Difetti corretti: scatola davanti alle facce; lei in piedi dietro il divano; secchiello sopra la bocca; montante della finestra sopra le facce; braccio che indicava passando sulla faccia di lui; spicchi di faccia ai bordi (il quadro intero è largo 1080/z, non 912/z: calcolare i bordi su tutto il quadro).
+- 15,6 s, -14,9 LUFS, picco -2,1, silenzio 6,3-7,35.
