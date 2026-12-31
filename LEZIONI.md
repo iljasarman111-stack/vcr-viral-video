@@ -345,3 +345,10 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Calves first looked like pigs: taller head, white blaze, big side ears with pink inside, beige muzzle, tail.
 - 17.2 s, -14.4 LUFS, true peak -2.0, silence 7.15-8.25 (calves sneak in).
 - Voice limit: the only offline voice is the piper test voice (16 kHz). A really human voice needs huggingface.co allowed (piper medium/high voices, libritts_r 904 speakers).
+
+## 31/12 09:13 - Analisi (fase 1)
+- Dati Studio nuovi: nessuno dopo "mamma alle 3: 17 visualizzazioni in 30 min". Chiesti gli screenshot di Coinvolgimento di mamma e dottore.
+- Il proprietario stanotte ha bocciato poliziotto e matrimonio: ritmo, storia, voce, disegno. Riferimento: MrBeast (posta in gioco grande, ritmo velocissimo).
+- Da oggi: storie con posta in gioco chiara (lavoro, soldi, regalo enorme) + azione fisica che si vede; 15-20 s; luci e ombre (lit layer del video mucca) come stile base.
+- Limite: voce sintetica unica finché huggingface.co è bloccato (detto al proprietario).
+- Scelte di oggi: A 21:45 "He Quit His Job for GTA 6 😳" (Reddit r/roommates, WGTC 25/12); B 17:00 "Grandma's GTA 6 Wish Came True 😭" (Jacqueline 82 anni, VGTimes 30/12) senza lutto e senza marche.
