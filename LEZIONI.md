@@ -359,3 +359,10 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Stile: luci del video mucca (lit layer) in salotto serale; 10 inquadrature in 13,8 s.
 - Difetti corretti: scatola davanti alle facce; lei in piedi dietro il divano; secchiello sopra la bocca; montante della finestra sopra le facce; braccio che indicava passando sulla faccia di lui; spicchi di faccia ai bordi (il quadro intero è largo 1080/z, non 912/z: calcolare i bordi su tutto il quadro).
 - 15,6 s, -14,9 LUFS, picco -2,1, silenzio 6,3-7,35.
+
+## 31/12 - Video A "He Quit His Job for GTA 6 😳" (per le 21:45)
+- Fonte: Reddit r/roommates (u/FeelingDrama1167) via We Got This Covered 25/12 e Attack of the Fanboy 27/12: lascia un lavoro da 28 $/h senza preavviso, ignora le chiamate, "pretty sure I'll get my job back"; l'azienda non lo riprende; risparmi finiti in edizione da collezione e consegne ogni giorno; ora chiede al coinquilino di pagare cibo e affitto. Il coinquilino: "We each do our part."
+- Struttura: escalation + ribaltamento (da re del divano a supplicante con la bolletta). Una sola stanza: sveglia spenta a schiaffo, telefono del capo sotto il cuscino, pila di sacchetti che cresce col cielo giorno/notte nella finestra, portafoglio vuoto con la falena (1 s di silenzio), il capo che scuote la testa nella chiamata, occhi da cucciolo con bolletta e menu.
+- Voci: narratore n, lui m (rubberband), il coinquilino b.
+- Difetti corretti: divano davanti al tavolino e alla sveglia (ordine di disegno), pila a colonna -> mucchio, carte davanti alle facce, falena sulla faccia, sopracciglia che sembravano arrabbiate.
+- 16,3 s, -14,4 LUFS, picco -2,2, silenzio 8,0-8,8.
