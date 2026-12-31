@@ -321,3 +321,9 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - REGOLA NUOVA (scelte del proprietario): "cartone vero, scene continue": 2-3 ambienti al massimo, personaggi GRANDI che si vedono sempre bene, ogni cosa raccontata dalle azioni e dai movimenti; niente riquadri o schermi divisi; durata 15-20 s se serve per capire; prendersi tutto il tempo necessario.
 - Nuovo video (al posto del ristorante, 02:53 del 31/12): "Who's Playing GTA 6 at 3 AM? 😳" — figlio che alle 3 di notte sbircia, entra, sotto una TV quasi sul soffitto c'è qualcuno di spalle col pad; si gira: è la MAMMA con i bigodini e il succo di frutta per bambini. Fonte: Shazoo 22/12/2026 da Reddit r/GTA ("My mom won't stop playing GTA 6, 3am btw"). 14,1 s, 6 scene continue. Copertina 7,2 s.
 - Tecnica: personaggio di spalle (momB) + giravolta (scala x 1→0→1) per la rivelazione; divano basso (schienale a 1060) se no la persona seduta sparisce.
+
+## 31/12 - Police / Xbox video ("He Called the Police Over GTA 6 😳")
+- Source: Dexerto 25/11/2026, TikTok @ciarabenson99 (~1M views). Ex used her Xbox account for 6 years, bought GTA 6 on it; she took it back; he called police; officer found no crime and asked "how's GTA?".
+- New tricks: angled side TV (skew) shows the game AND the face with no split screen; small profile picture on the TV and on her phone tells "whose account" without text; his picture flies off her phone when she taps.
+- First contact sheet: characters too small at zoom 1.55 and her phone covered her face -> zoom 1.7-2.1, phone moved to her side.
+- 14.1 s, -14.7 LUFS, true peak -2.2, silence 7.17-8.08 before the cop twist.
