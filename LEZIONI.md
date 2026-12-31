@@ -336,3 +336,12 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - NEW VOICE (voice4.py): men = rubberband formant -14% + pitch -32% at the same speed (no more slow, muffled voice); women = formant +5%, pitch +18% (before, woman and narrator sounded the same). Not heard by ear: owner must judge.
 - Guests that would show as slivers at the frame edge are not drawn in close-ups.
 - 15.6 s, -14.3 LUFS, true peak -2.0, silence 10.3-11.2 (they see the video).
+
+## 31/12 - Cow video ("He Played GTA 6 on His Cow 😳") - MrBeast-style attempt
+- Owner on the wedding video: doesn't like rhythm, story, voice OR drawing style. Example he likes: MrBeast.
+- Source: SWNS 16/12/2026. Ayoub (from Casablanca, lives in the US, visiting home) projected GTA VI with a portable laser projector + PlayStation onto his cow Bella in the family barn, candlelight, sitting on hay bales. Bella "completely unbothered", "just stood there chewing", "barely moved an inch". Her calves ate the hay bales he sat on, tried to eat his chair, nearly knocked the projector over several times. 5M+ views (headline 5.6M) on Instagram. His quote: Bella had "better composure than most online players". Viewer: "First person in history to do this."
+- NEW LOOK: night barn with real lighting. lib_cw.js makes the context swappable (let x) so lit() draws characters on a layer and paints candle light + projector light on them (source-atop); additive candle bloom, projector beam with dust, film grain, vignette. First try was too dark and the candles burned out the face: lighter barn, candles moved away from faces, lantern high on the wall.
+- Pacing: 13 shots in 15.5 s (cut or camera punch about every 0.6-1.2 s), energetic narrator (ls .48, all lines lifted).
+- Calves first looked like pigs: taller head, white blaze, big side ears with pink inside, beige muzzle, tail.
+- 17.2 s, -14.4 LUFS, true peak -2.0, silence 7.15-8.25 (calves sneak in).
+- Voice limit: the only offline voice is the piper test voice (16 kHz). A really human voice needs huggingface.co allowed (piper medium/high voices, libritts_r 904 speakers).
