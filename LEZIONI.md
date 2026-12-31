@@ -327,3 +327,12 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - New tricks: angled side TV (skew) shows the game AND the face with no split screen; small profile picture on the TV and on her phone tells "whose account" without text; his picture flies off her phone when she taps.
 - First contact sheet: characters too small at zoom 1.55 and her phone covered her face -> zoom 1.7-2.1, phone moved to her side.
 - 14.1 s, -14.7 LUFS, true peak -2.2, silence 7.17-8.08 before the cop twist.
+
+## 31/12 - Blimp wedding video ("GTA 6 Crashed Their Wedding 😳") - 3-hour version
+- Owner on the police video: "animazione/movimenti, voce, storia poco chiara... un po' tutto". Asked for a new story from zero with 3 hours.
+- Source: Browardist 12/11/2026. Alexis Amechi and Donny Zinkin married 8/11 at The Diplomat, Hollywood Beach (FL), under a chuppah; a GTA VI Vice City blimp floated behind them; guest Glen Primak filmed it; the couple only saw it the next day when friends and family sent videos; "We couldn't stop laughing"; they joked it was good luck. Cartoon people, no names in the video.
+- Story told by the picture alone: frame 0 = couple about to kiss, pink blimp (game on its side screen) sliding in behind them; guests look up, point, film; couple cheers, eyes closed; next morning phones explode with message bubbles; they look, freeze, turn to each other, burst out laughing; he lifts the phone: "It's good luck!".
+- Only 2 places (beach, hotel room), one continuous camera on the beach (close-up -> pull back -> push in), big faces, every action full-body (lean in, point up, phones up, arms up, jolt awake, reach, laugh with tears).
+- NEW VOICE (voice4.py): men = rubberband formant -14% + pitch -32% at the same speed (no more slow, muffled voice); women = formant +5%, pitch +18% (before, woman and narrator sounded the same). Not heard by ear: owner must judge.
+- Guests that would show as slivers at the frame edge are not drawn in close-ups.
+- 15.6 s, -14.3 LUFS, true peak -2.0, silence 10.3-11.2 (they see the video).
