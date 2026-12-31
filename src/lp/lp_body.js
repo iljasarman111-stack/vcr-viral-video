@@ -48,19 +48,23 @@ function main(t){x.save();
  const days=seg(t,K.DAYS+.05,K.SIL-K.DAYS-.15),step=Math.min(5,Math.floor(days*5)+1);
  const wv=t<K.BURG+.2?1:t<K.DAYS?lerp(1,1.3,eio(seg(t,K.BURG+.2,1.2))):t<K.SIL?lerp(1.3,WMAX,step/5):WMAX;
  let z,cx,cy,mode,tv=null;
- const TZ=4.2,TCX=840,TCY=845;
- if(t<K.DOOR){mode='wave';z=lerp(1.7,1.74,seg(t,0,1.3));cx=300;cy=1100}
- else if(t<K.SNEAK){mode='evil';const k=eio(seg(t,1.8,.3));z=lerp(1.74,1.85,k)*punch(t,1.8,.18,.06);cx=lerp(300,410,k);cy=lerp(1100,1110,k)}
- else if(t<K.BURG){mode='sneak';const k=eio(seg(t,K.SNEAK,.5));z=lerp(1.85,1.55,k);cx=lerp(410,600,k);cy=lerp(1110,1060,k)}
- else if(t<K.CACK){mode='tv';tv={w:wv,eat:1};z=TZ*lerp(1,1.04,seg(t,K.BURG,1.45))*punch(t,K.BURG,.18,.05);cx=TCX;cy=TCY}
- else if(t<K.DAYS){mode='cackle';z=1.75*punch(t,K.CACK,.18,.06);cx=422;cy=1080}
- else if(t<K.SIL){mode='tv';const night=(1-Math.cos(days*5*Math.PI*2))/2*.55;tv={w:wv,eat:1,night};z=4.8*punch(t,K.DAYS+.05+(step-1)*(K.SIL-K.DAYS-.15)/5,.14,.05);cx=842;cy=850}
- else if(t<K.NOTE){mode='sil';z=lerp(1.5,1.55,seg(t,K.SIL,.8));cx=615;cy=1060}
- else if(t<K.CHIN){mode='note';z=1.55*punch(t,K.NOTE,.16,.04);cx=615;cy=1060}
- else if(t<K.CHIN2){mode='tv';tv={w:WMAX,chin:1,chinP:eo(seg(t,K.CHIN,.25))};{const k=eio(seg(t,K.CHIN,.22));z=lerp(TZ,7.6,k);cx=lerp(TCX,850,k);cy=lerp(TCY,842,k)}}
- else if(t<K.LAUGH){mode='chin2';z=1.55*punch(t,K.CHIN2,.16,.05);cx=615;cy=1060}
- else if(t<K.LOOP){mode='laugh';z=1.55*punch(t,K.LAUGH,.2,.07);cx=615;cy=1060}
- else{mode='wave';z=1.7*punch(t,K.LOOP,.18,.05);cx=300;cy=1100}
+ // every shot fits inside the safe box x 150-930, y 300-1340, centred at (540,820)
+ const fit=(x0,x1,y0,y1,f)=>{const zz=f*Math.min(780/(x1-x0),1040/(y1-y0));return[zz,(x0+x1)/2,(y0+y1)/2+140/zz]};
+ const WAVE=fit(95,525,744,1340,.85),GIRL=[1.6,430,1042+140/1.6],SOFA=fit(310,950,748,1335,1),TVF=fit(733,947,748,940,.9),HERO=[6.2,850,850.5+140/6.2];
+ const mix=(A,B,k)=>[lerp(A[0],B[0],k),lerp(A[1],B[1],k),lerp(A[2],B[2],k)];let F;
+ if(t<K.DOOR){mode='wave';F=WAVE}
+ else if(t<K.SNEAK){mode='evil';F=mix(WAVE,GIRL,eio(seg(t,1.8,.3)));F[0]*=punch(t,1.8,.18,.06)}
+ else if(t<K.BURG){mode='sneak';F=mix(GIRL,SOFA,eio(seg(t,K.SNEAK,.5)))}
+ else if(t<K.CACK){mode='tv';tv={w:wv,eat:1};F=[...TVF];F[0]*=lerp(1,1.03,seg(t,K.BURG,1.45))*punch(t,K.BURG,.18,.05)}
+ else if(t<K.DAYS){mode='cackle';F=[...SOFA];F[0]*=punch(t,K.CACK,.18,.06)}
+ else if(t<K.SIL){mode='tv';const night=(1-Math.cos(days*5*Math.PI*2))/2*.55;tv={w:wv,eat:1,night};F=[...TVF];F[0]*=punch(t,K.DAYS+.05+(step-1)*(K.SIL-K.DAYS-.15)/5,.14,.05)}
+ else if(t<K.NOTE){mode='sil';F=[...SOFA]}
+ else if(t<K.CHIN){mode='note';F=[...SOFA];F[0]*=punch(t,K.NOTE,.16,.04)}
+ else if(t<K.CHIN2){mode='tv';tv={w:WMAX,chin:1,chinP:eo(seg(t,K.CHIN,.25))};F=mix(TVF,HERO,eio(seg(t,K.CHIN,.22)))}
+ else if(t<K.LAUGH){mode='chin2';F=[...SOFA];F[0]*=punch(t,K.CHIN2,.16,.05)}
+ else if(t<K.LOOP){mode='laugh';F=[...SOFA];F[0]*=punch(t,K.LAUGH,.2,.07)}
+ else{mode='wave';F=[...WAVE];F[0]*=punch(t,K.LOOP,.18,.05)}
+ [z,cx,cy]=F;
  cam(z*punch(t,0,.2,.05),cx,cy);
  const leaf=mode=='wave'?.75:mode=='evil'?null:0;
  home(t,{door:leaf});homeLights();

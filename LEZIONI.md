@@ -6,3 +6,4 @@
 - Primi piani TV senza personaggi davanti (prima il braccio di lui entrava nel quadro). Doppio mento: disegnarlo PRIMA della testa così la linea della testa fa la piega; zoom forte (z 7.6) per leggerlo.
 - Uscita dalla porta: lui si rimpicciolisce nel corridoio buio e la porta si chiude sopra; niente faccia tagliata.
 - brow: valori positivi = sopracciglia arrabbiate/cattive, negativi = alzate/sorprese (il riassunto vecchio diceva il contrario).
+- 31/12 18:00 il proprietario: "più piccolo, che si adatti allo schermo, che si veda tutto". Fix: helper fit(x0,x1,y0,y1,f) che mette ogni inquadratura nel riquadro sicuro x 150–930, y 300–1340, centrato a (540,820), con f .85 (persone), .9 (TV), 1.0 (divano+TV). Zoom ~15–22% più bassi di prima. Usarlo SEMPRE dai prossimi video.
