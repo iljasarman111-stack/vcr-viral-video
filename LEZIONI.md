@@ -351,4 +351,4 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Il proprietario stanotte ha bocciato poliziotto e matrimonio: ritmo, storia, voce, disegno. Riferimento: MrBeast (posta in gioco grande, ritmo velocissimo).
 - Da oggi: storie con posta in gioco chiara (lavoro, soldi, regalo enorme) + azione fisica che si vede; 15-20 s; luci e ombre (lit layer del video mucca) come stile base.
 - Limite: voce sintetica unica finché huggingface.co è bloccato (detto al proprietario).
-- Scelte di oggi: A 21:45 "He Quit His Job for GTA 6 😳" (Reddit r/roommates, WGTC 25/12); B 17:00 "Grandma's GTA 6 Wish Came True 😭" (Jacqueline 82 anni, VGTimes 30/12) senza lutto e senza marche.
+- Scelte di oggi: A 21:45 "He Quit His Job for GTA 6 😳" (Reddit r/roommates, WGTC 25/12); B 17:00 "She Wants to WATCH Him Play GTA 6 😳" (Reddit AITA, TwistedSifter 24/11). La nonna col regalo di Natale era già fatta: scartata.
