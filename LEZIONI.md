@@ -375,3 +375,9 @@ Obiettivo: video 10/10 che fanno mettere like e iscrivere, migliorando ogni aspe
 - Uscita dalla porta: lui si rimpicciolisce nel corridoio buio e la porta si chiude sopra; niente faccia tagliata.
 - brow: valori positivi = sopracciglia arrabbiate/cattive, negativi = alzate/sorprese (il riassunto vecchio diceva il contrario).
 - 31/12 18:00 il proprietario: "più piccolo, che si adatti allo schermo, che si veda tutto". Fix: helper fit(x0,x1,y0,y1,f) che mette ogni inquadratura nel riquadro sicuro x 150–930, y 300–1340, centrato a (540,820), con f .85 (persone), .9 (TV), 1.0 (divano+TV). Zoom ~15–22% più bassi di prima. Usarlo SEMPRE dai prossimi video.
+
+## 01/01/2027 09:13 - Analisi (fase 1)
+- Dati Studio del proprietario (screenshot 31/12 18:39, scheda Contenuti, ultimi 28 giorni): 21,9K visualizzazioni, tutte arrivate dal 22/12 in poi (picco ~4K al giorno il 29-30/12, poi ~2,3K); secondo riquadro 8,8K con +88.670% sul periodo prima; ha continuato a guardare 43,0% contro 57,0% che scorre. Mancano i numeri per video di ieri (ragazza 17:00, lavoro lasciato 21:45, hamburger): chiesti.
+- Il 57% scorre nel primo istante: il problema numero 1 resta il fotogramma 0. Regola: l'azione più strana o la faccia più forte del video deve esserci già a 0,0-0,5 s (nel video hamburger il ghigno arriva solo a 1,8 s: proposto al proprietario di anticiparlo, in attesa della risposta).
+- Il proprietario 31/12 sera: video hamburger "venuto bene"; unica richiesta: tutto più piccolo e dentro lo schermo (fatto con fit() nel riquadro sicuro). È il primo video di oggi/ieri promosso senza critiche a storia, voce o disegno: tenere quello stile (una casa, inganno visivo, doppio mento che si vede, zoom controllati).
+- Errore mio del 31/12: copiando LEZIONI.md dalla cartella di lavoro ho sovrascritto il file del repo; ripristinato dalla cronologia (commit 14f5d38). Da ora aggiungere righe SOLO con cat >> nel file del repo.
